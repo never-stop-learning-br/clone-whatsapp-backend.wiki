@@ -6,3 +6,31 @@ Every model inside the application, may have the following fields:
 * `createdAt`: Auto generated date field to indicate when was created the data;
 * `updatedAt`: Auto updated date field to indicate when was updated the data;
 * `deletedAt` (optional): field to indicate when was deleted the data (known as `soft delete`);
+
+# User Fields
+
+The _user model_ has all "Common Fields" and the following:
+
+- `username`: 
+  - tipo `string`;
+  - validações de campo:
+    - deve ser `único` dentro da plataforma:
+    - deve ser `insensitive case`. (ex.: `TeStE123` e `TESTE123`, serão convertidos para `teste123`, portanto, os dois são o mesmo `username`);
+    - deve ter `somente letras e números`;
+    - deve `começar` com uma letra;
+    - deve ter no mínimo `4 caracteres`;
+    - deve ter no máximo `32 caracteres`;
+- `email`: 
+  - tipo `string`;
+  - validações de campo: 
+    - deve ser `único` por `username`;
+    - deve ter no mínimo `8 caracteres`;
+    - deve ter no máximo `256 caracteres`;
+    - deve ter validação de campo "email";
+- `password`:
+  - tipo `string`;
+  - validações de campo:
+    - deve ter no mínimo `6 caracteres`;
+    - deve ter no máximo `256 caracteres`;
+    - deve ter validação de senha, ou seja, no mínimo `1 letra`, no mínimo `1 número` e no mínimo `1 caractere especial` (os caracteres especiais válidos serão: `!@#$%` apenas);
+

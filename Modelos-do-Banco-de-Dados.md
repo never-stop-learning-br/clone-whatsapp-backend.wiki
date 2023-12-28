@@ -17,6 +17,7 @@ O _user model_ tem todos os "Campos Comuns" e os seguintes:
 
 - `username`: 
   - tipo `string`;
+  - `obrigatório`;
   - validações de campo:
     - deve ser `único` dentro da plataforma:
     - deve ser `insensitive case`. (ex.: `TeStE123` e `TESTE123`, serão convertidos para `teste123`, portanto, os dois são o mesmo `username`);
@@ -26,6 +27,7 @@ O _user model_ tem todos os "Campos Comuns" e os seguintes:
     - deve ter no máximo `32 caracteres`;
 - `email`: 
   - tipo `string`;
+  - `obrigatório`;
   - validações de campo: 
     - deve ser `único` por `username`;
     - deve ter no mínimo `8 caracteres`;
@@ -33,6 +35,7 @@ O _user model_ tem todos os "Campos Comuns" e os seguintes:
     - deve ter validação de campo "email";
 - `password`:
   - tipo `string`;
+  - `obrigatório`;
   - validações de campo:
     - deve ter no mínimo `6 caracteres`;
     - deve ter no máximo `256 caracteres`;

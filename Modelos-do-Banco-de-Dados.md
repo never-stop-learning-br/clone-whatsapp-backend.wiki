@@ -41,3 +41,12 @@ O _user model_ tem todos os "Campos Comuns" e os seguintes:
     - deve ter no máximo `256 caracteres`;
     - deve ter validação de senha, ou seja, no mínimo `1 letra`, no mínimo `1 número` e no mínimo `1 caractere especial` (os caracteres especiais válidos serão: `!@#$%` apenas);
 
+### User Indexes
+
+O modelo de _user_, terá os seguintes _indexes_:
+
+- um _single index_, do tipo [`text`](https://www.mongodb.com/docs/manual/core/indexes/index-types/index-text/), com o campo: `email`;
+- um _single index_, do tipo [`ascending`](https://www.mongodb.com/docs/manual/core/indexes/index-types/index-single/create-single-field-index/#std-label-index-create-ascending-single-field), com o campo: `username`;
+
+
+
